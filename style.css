@@ -1,0 +1,316 @@
+/* Universal Reset & Base Styles */
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: sans-serif;
+}
+
+body {
+    background-color: #f8f8f8;
+    color: #333;
+}
+
+/* Header Banner */
+.header-banner {
+    height: 80px;
+    background-color: #d1e5e5;
+    border-bottom: 1px solid #c0d1d1;
+}
+
+/* Main Layout */
+.content-container {
+    max-width: 1200px;
+    margin: 0 auto;
+    padding: 50px 20px 80px;
+    display: flex;
+    justify-content: space-between;
+    gap: 40px;
+    background-color: #fff;
+    box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+}
+
+/* Contact Info Section (Left) */
+.contact-info {
+    flex: 1;
+    min-width: 300px;
+    padding-right: 50px;
+}
+
+.get-in-touch {
+    font-size: 3.5rem;
+    font-weight: 400;
+    line-height: 1.1;
+    margin-bottom: 25px;
+    color: #2e2e2e;
+    letter-spacing: -1px;
+    display: block;
+}
+
+.description {
+    font-size: 0.95rem;
+    line-height: 1.6;
+    margin-bottom: 20px;
+    max-width: 450px;
+}
+
+.booking-link {
+    color: #2e2e2e;
+    text-decoration: underline;
+    font-weight: bold;
+}
+
+.contact-details {
+    margin-bottom: 30px;
+    line-height: 1.8;
+    font-size: 0.9rem;
+}
+
+/* Social Icons */
+.social-icons {
+    display: flex;
+    gap: 15px;
+    margin-top: 20px;
+    color: #2e2e2e;
+}
+
+.social-icons a {
+    color: inherit;
+    font-size: 1.1rem;
+    transition: color 0.3s ease;
+}
+
+.social-icons a:hover {
+    color: #888;
+}
+
+/* Contact Form Section (Right) */
+.contact-form-container {
+    flex: 2;
+    min-width: 450px;
+}
+
+.contact-form {
+    display: flex;
+    flex-direction: column;
+    gap: 20px;
+    width: 100%;
+    max-width: 600px;
+}
+
+.form-row {
+    display: flex;
+    flex-direction: column;
+    width: 100%;
+}
+
+label {
+    font-size: 0.8rem;
+    font-weight: 500;
+    margin-bottom: 5px;
+    color: #777;
+    text-transform: capitalize;
+}
+
+.required {
+    color: #777;
+    font-weight: 400;
+}
+
+input[type="text"],
+input[type="email"],
+input[type="tel"],
+textarea {
+    width: 100%;
+    padding: 10px;
+    border: 1px solid #ccc;
+    border-radius: 0;
+    font-size: 0.95rem;
+    background-color: #fff;
+}
+
+input:focus,
+textarea:focus {
+    border-color: #a8a8a8;
+    outline: none;
+}
+
+textarea {
+    resize: vertical;
+    min-height: 120px;
+}
+
+/* Name Fields */
+.name-fields {
+    flex-direction: row;
+    gap: 20px;
+}
+
+.name-fields .input-group {
+    flex: 1;
+}
+
+.name-fields .input-group:last-child input {
+    margin-top: 18px; 
+}
+
+.name-fields input {
+    padding-top: 10px;
+}
+
+.visually-hidden {
+    position: absolute;
+    width: 1px;
+    height: 1px;
+    margin: -1px;
+    overflow: hidden;
+    clip: rect(0, 0, 0, 0);
+    border: 0;
+}
+
+@media (max-width: 900px) {
+    .content-container {
+        flex-direction: column;
+        padding: 40px 25px;
+        max-width: 100%;
+        margin: 0 auto;
+        box-shadow: none;
+        align-items: center;
+    }
+
+    .contact-info {
+        padding-right: 0;
+        margin-bottom: 30px;
+        text-align: center;
+    }
+
+    .get-in-touch {
+        display: block;
+        font-size: 2.4rem;
+        margin-top: 0;
+    }
+
+    .description {
+        margin: 0 auto 20px;
+        max-width: 90%;
+    }
+
+    .contact-details {
+        text-align: center;
+    }
+
+    .social-icons {
+        justify-content: center;
+    }
+
+    .name-fields {
+        flex-direction: column;
+        gap: 15px;
+    }
+
+    .contact-form-container {
+        width: 100%;
+        display: flex;
+        justify-content: center;
+        min-width: unset;
+    }
+
+    .contact-form {
+        width: 90%;
+        max-width: 400px;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+        width: 100%;
+        padding: 10px;
+        font-size: 0.9rem;
+    }
+}
+
+
+@media (max-width: 510px) {
+    body {
+        background-color: #3f4736;
+        padding: 0;
+    }
+    
+    .header-banner {
+        display: none;
+    }
+
+    .content-container {
+        padding: 25px 15px;
+        align-items: center;
+        margin: 0 15px;
+        box-shadow: none;
+    }
+
+    .contact-info {
+        text-align: center;
+        width: 100%;
+        padding-bottom: 20px;
+        border-bottom: 1px solid #eee;
+        margin-bottom: 0;
+    }
+
+    .get-in-touch {
+        display: block;
+        font-size: 1.8rem;
+        text-align: center;
+        margin-bottom: 20px;
+    }
+    
+    .description {
+        font-size: 0.9rem;
+        max-width: 95%;
+        margin: 0 auto 15px;
+    }
+    
+    .contact-details {
+        margin-bottom: 15px;
+        font-size: 0.85rem;
+    }
+
+    .contact-form-container {
+        width: 100%;
+        min-width: 100%;
+        padding-top: 20px;
+    }
+
+    .contact-form {
+        width: 100%;
+        max-width: 350px;
+        margin: 0 auto;
+    }
+
+    .name-fields {
+        flex-direction: column;
+        gap: 15px;
+    }
+    
+    .name-fields .input-group:first-child label {
+        display: block;
+        position: static;
+        width: auto;
+        height: auto;
+        margin: 0 0 5px 0;
+        overflow: visible;
+        clip: auto;
+        border: 0;
+    }
+    
+    .name-fields .input-group:last-child label.visually-hidden {
+        display: none;
+    }
+
+    input[type="text"],
+    input[type="email"],
+    input[type="tel"],
+    textarea {
+        font-size: 0.85rem;
+        padding: 8px;
+    }
+}
